@@ -12,4 +12,12 @@
 
 Since Beta 1.4, the API has been rewrote with a lot of new stuff to get the kills, the last damager and to check if an option is enabled and disabled.
 
+### Getting the kills of a player
+To get the kills of a player, you just need to use the `API::getKills` function with the player you want to get the kills from:
+
+```php
+$player = $event->getPlayer();
+ItzLightyHD\KnockbackFFA\API::getKills($player);
+```
+
 **Still W.I.P.**
