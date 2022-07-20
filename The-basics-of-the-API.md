@@ -26,7 +26,7 @@ When the player gets hit by another player, the game saves the last damager. To 
 $player = $event->getPlayer();
 ItzLightyHD\KnockbackFFA\API::getLastDmg($player);
 ```
-You'll either get an integer value or a string value that contains "none".
+You'll either get the exact player or a string value that contains "none".
 
 ### Checking the game configuration
 You might find useful to check what options are enabled and what aren't. All the functions return a bool value, so you should check if the function returns either true or false.
@@ -35,3 +35,4 @@ These are the following functions:
 - `API::isBowEnabled` -> Checks if the bow is enabled
 - `API::isSnowballsEnabled` -> Checks if the snowballs are enabled
 - `API::isLeapEnabled` -> Checks if the leap is enabled
+- `API::isDoubleJumpEnabled` -> Checks if double jump is enabled
